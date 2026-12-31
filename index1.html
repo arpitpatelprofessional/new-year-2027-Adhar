@@ -3,24 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy New Year 2027 | ArpanamTech</title>
-  <meta name="description" content="A fresh New Year 2027 wish from ArpanamTech. Tap to open your card and light up the sky." />
+  <title>Happy New Year 2027 | Adharshila Infra Engineers Private Limited</title>
+  <meta name="description" content="A fresh New Year 2027 wish from Adharshila Infra Engineers Private Limited. Tap to open your card and light up the sky." />
   <meta name="theme-color" content="#070c1a" />
 
   <!-- Link preview for WhatsApp, Instagram & social sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Happy New Year 2027 | ArpanamTech" />
-  <meta property="og:description" content="Tap to unlock a special New Year 2027 wish from ArpanamTech, open 3 wish cards, and launch fireworks." />
+  <meta property="og:title" content="Happy New Year 2027 | Adharshila Infra Engineers Private Limited" />
+  <meta property="og:description" content="Tap to unlock a special New Year 2027 wish from Adharshila Infra Engineers Private Limited, open 3 wish cards, and launch fireworks." />
+  <!-- Optional: agar logo live website par uploaded ho to neeche wali line uncomment karein -->
+  <!-- <meta property="og:image" content="https://www.adharshilainfraengineers.com/logo.png" /> -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Happy New Year 2027 | ArpanamTech" />
-  <meta name="twitter:description" content="Tap to unlock a special New Year 2027 wish from ArpanamTech." />
+  <meta name="twitter:title" content="Happy New Year 2027 | Adharshila Infra Engineers Private Limited" />
+  <meta name="twitter:description" content="Tap to unlock a special New Year 2027 wish from Adharshila Infra Engineers Private Limited." />
 
-  <!-- Golden star favicon -->
+  <!-- Browser tab favicon (agar logo.png favicon rakhna ho to neeche wali line uncomment karein) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070c1a'/%3E%3Cpath d='M32 8l5.5 18.5L56 32l-18.5 5.5L32 56l-5.5-18.5L8 32l18.5-5.5z' fill='%23f6c85f'/%3E%3C/svg%3E" />
+  <!-- <link rel="icon" type="image/png" href="./logo.png" /> -->
 
   <!-- Clean modern fonts with system fallback -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
@@ -179,7 +182,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: clamp(14px, 2.5vw, 24px) clamp(18px, 4vw, 48px);
+      gap: 12px;
+      padding: clamp(14px, 2.5vw, 24px) clamp(14px, 4vw, 48px);
       pointer-events: none;
       z-index: 40;
     }
@@ -188,18 +192,34 @@
       display: inline-flex;
       align-items: center;
       gap: 9px;
+      max-width: calc(100% - 58px);
       font-family: 'Outfit', sans-serif;
-      font-size: 0.92rem;
+      font-size: clamp(0.7rem, 1.35vw, 0.88rem);
       font-weight: 600;
-      letter-spacing: 0.14em;
+      line-height: 1.25;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: rgba(243, 246, 255, 0.9);
-      padding: 8px 14px;
+      color: rgba(243, 246, 255, 0.92);
+      padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(8, 16, 36, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(8, 16, 36, 0.58);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
+    }
+
+    .brand-tag span:last-child {
+      min-width: 0;
+    }
+
+    /* Top-left logo icon (round/square photo ho to object-fit: cover aur border-radius: 50% kar sakte hain) */
+    .brand-logo {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
     }
 
     .brand-dot {
@@ -208,10 +228,12 @@
       border-radius: 50%;
       background: linear-gradient(135deg, var(--gold), var(--cyan));
       box-shadow: 0 0 12px var(--gold);
+      flex-shrink: 0;
     }
 
     .sound-btn {
       pointer-events: auto;
+      flex-shrink: 0;
       width: 44px;
       height: 44px;
       border-radius: 50%;
@@ -259,7 +281,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 88px clamp(20px, 5vw, 56px) 120px;
+      padding: clamp(84px, 11vh, 104px) clamp(20px, 5vw, 56px) 110px;
       transition: opacity 0.42s ease, transform 0.42s ease;
     }
 
@@ -342,6 +364,31 @@
       display: flex;
       flex-direction: column;
       align-items: center;
+    }
+
+    /* Glowing opening screen logo emblem */
+    .portal-logo-wrap {
+      width: clamp(74px, 12vw, 96px);
+      height: clamp(74px, 12vw, 96px);
+      border-radius: 50%;
+      padding: 12px;
+      margin-bottom: clamp(16px, 2.4vw, 22px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: linear-gradient(145deg, rgba(16, 28, 56, 0.85), rgba(6, 12, 28, 0.92));
+      border: 1.5px solid rgba(246, 200, 95, 0.45);
+      box-shadow: 0 0 34px rgba(246, 200, 95, 0.22), 0 0 60px rgba(91, 224, 247, 0.12), inset 0 0 18px rgba(246, 200, 95, 0.1);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .portal-logo {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
     }
 
     .eyebrow-pill {
@@ -454,10 +501,25 @@
 
     .portal-sign {
       margin-top: 28px;
-      font-size: 0.84rem;
-      letter-spacing: 0.22em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      max-width: 92vw;
+      text-align: center;
+      font-size: clamp(0.76rem, 1.4vw, 0.86rem);
+      line-height: 1.5;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: rgba(180, 194, 224, 0.72);
+      color: rgba(180, 194, 224, 0.84);
+      text-decoration: none;
+      cursor: pointer;
+      transition: color 0.2s ease, text-shadow 0.2s ease;
+    }
+
+    .portal-sign:hover {
+      color: var(--gold);
+      text-shadow: 0 0 16px rgba(246, 200, 95, 0.35);
     }
 
     /* SCREEN 2: Full-Bleed Celebration */
@@ -479,7 +541,7 @@
       width: 100%;
       max-width: 1320px;
       margin: 0 auto;
-      padding: clamp(86px, 11vh, 118px) clamp(20px, 5vw, 56px) clamp(100px, 13vh, 136px);
+      padding: clamp(92px, 12vh, 124px) clamp(20px, 5vw, 56px) clamp(112px, 15vh, 148px);
       display: flex;
       flex-direction: column;
       gap: clamp(32px, 5vh, 52px);
@@ -540,9 +602,10 @@
 
     .sign-name {
       font-family: 'Outfit', sans-serif;
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      line-height: 1.4;
+      letter-spacing: 0.05em;
       color: var(--gold);
     }
 
@@ -836,6 +899,55 @@
       text-align: center;
     }
 
+    /* Footer Website Link */
+    .site-footer {
+      display: flex;
+      justify-content: center;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .site-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      max-width: 92vw;
+      text-align: center;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(0.8rem, 1.4vw, 0.9rem);
+      font-weight: 600;
+      line-height: 1.4;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      text-decoration: none;
+      background: rgba(8, 16, 36, 0.62);
+      border: 1px solid rgba(246, 200, 95, 0.3);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: transform 0.2s ease, color 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .site-link:hover {
+      color: #fff6dc;
+      border-color: rgba(246, 200, 95, 0.72);
+      background: rgba(246, 200, 95, 0.14);
+      box-shadow: 0 0 22px rgba(246, 200, 95, 0.24);
+      transform: translateY(-1px);
+    }
+
+    .site-link:active {
+      transform: scale(0.97);
+    }
+
+    .site-link svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
     /* Toast notification */
     .toast {
       position: fixed;
@@ -887,20 +999,31 @@
       }
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 600px) {
       .brand-tag {
-        font-size: 0.78rem;
-        padding: 7px 12px;
-        letter-spacing: 0.1em;
+        border-radius: 16px;
+        padding: 6px 11px;
+        letter-spacing: 0.04em;
       }
 
+      .brand-logo {
+        width: 24px;
+        height: 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
       .btn {
         width: 100%;
         max-width: 300px;
       }
+
+      .site-link {
+        border-radius: 18px;
+        padding: 10px 16px;
+      }
     }
   </style>
-  
 </head>
 <body>
   <!-- Full-bleed background visuals -->
@@ -942,8 +1065,14 @@
   <!-- Minimal top bar -->
   <header class="topbar">
     <div class="brand-tag">
-      <span class="brand-dot" aria-hidden="true"></span>
-      <span>ArpanamTech</span>
+      <img
+        src="./logo.png"
+        alt="Adharshila Infra Engineers Private Limited Logo"
+        class="brand-logo"
+        onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='inline-block';"
+      />
+      <span class="brand-dot" aria-hidden="true" style="display:none;"></span>
+      <span>Adharshila Infra Engineers Private Limited</span>
     </div>
     <button type="button" id="soundBtn" class="sound-btn" aria-label="Toggle sound" aria-pressed="true">
       <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -968,6 +1097,14 @@
     </div>
 
     <div class="portal-content">
+      <div class="portal-logo-wrap">
+        <img
+          src="./logo.png"
+          alt="Adharshila Infra Engineers Private Limited Logo"
+          class="portal-logo"
+          onerror="if(this.parentElement) this.parentElement.style.display='none';"
+        />
+      </div>
       <div class="eyebrow-pill">A New Year Note</div>
       <div class="year-shift" aria-label="2026 to 2027">
         <span class="year-old">2026</span>
@@ -980,7 +1117,12 @@
       <button type="button" id="unlockBtn" class="unlock-btn">
         <span>Unlock 2027</span>
       </button>
-      <div class="portal-sign">From ArpanamTech</div>
+      <a
+        href="https://www.adharshilainfraengineers.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="portal-sign"
+      >From Adharshila Infra Engineers Private Limited ↗</a>
     </div>
   </main>
 
@@ -995,7 +1137,7 @@
             May this new year bring you good health, calm days, and real growth. Wishing you big wins, happy memories, and people who always keep you smiling.
           </p>
           <div class="hero-sign">
-            <span class="sign-name"> Best wishes From ArpanamTech</span>
+            <span class="sign-name">Best wishes From Adharshila Infra Engineers Private Limited</span>
             <span class="sign-city">Lucknow, India</span>
           </div>
         </div>
@@ -1093,6 +1235,22 @@
         </div>
         <p class="sky-tip">Tap anywhere on the sky for fireworks.</p>
       </section>
+
+      <footer class="site-footer">
+        <a
+          href="https://www.adharshilainfraengineers.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="site-link"
+        >
+          <span>Visit Adharshila Infra Engineers Private Limited</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+      </footer>
     </div>
   </main>
 
@@ -1239,8 +1397,7 @@
           gain.connect(masterGain);
           src.start(now);
           src.stop(now + 0.36);
-        } catch (err) {}         
-
+        } catch (err) {}
       }
 
       function playBurst(power = 1) {
@@ -1732,8 +1889,8 @@
 
       shareBtn.addEventListener('click', async () => {
         const shareData = {
-          title: 'Happy New Year 2027 | ArpanamTech',
-          text: 'Open this New Year 2027 wish from ArpanamTech!',
+          title: 'Happy New Year 2027 | Adharshila Infra Engineers Private Limited',
+          text: 'Open this New Year 2027 wish from Adharshila Infra Engineers Private Limited!',
           url: window.location.href
         };
 
